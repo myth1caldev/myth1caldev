@@ -1,4 +1,4 @@
-<h1 align="center">Mythical</h1>
+<h1 align="center">𝓽𝓭</h1>
 <p align="center">
   Full-Stack Developer · Czech Republic
 </p>
